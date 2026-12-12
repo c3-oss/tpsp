@@ -12,12 +12,12 @@ aplicação de linha de comando que exibe o estado atual das linhas do
 > **AVISO**: Este projeto não possui relações com o Estado de São Paulo,
 > a CPTM, o Metro ou qualquer outro órgão governamental.
 
-[ci-shield]: https://img.shields.io/github/actions/workflow/status/caian-org/tpsp/ci.yml?label=ci&logo=github&style=flat-square
-[ci-url]: https://github.com/caian-org/tpsp/actions/workflows/ci.yml
-[rel-shield]: https://img.shields.io/github/actions/workflow/status/caian-org/tpsp/release.yml?label=release&logo=github&style=flat-square
-[rel-url]: https://github.com/caian-org/tpsp/actions/workflows/release.yml
-[tag-shield]: https://img.shields.io/github/tag/caian-org/tpsp.svg?logo=git&logoColor=FFF&style=flat-square
-[tag-url]: https://github.com/caian-org/tpsp/releases
+[ci-shield]: https://img.shields.io/github/actions/workflow/status/c3-oss/tpsp/ci.yml?label=ci&logo=github&style=flat-square
+[ci-url]: https://github.com/c3-oss/tpsp/actions/workflows/ci.yml
+[rel-shield]: https://img.shields.io/github/actions/workflow/status/c3-oss/tpsp/release.yml?label=release&logo=github&style=flat-square
+[rel-url]: https://github.com/c3-oss/tpsp/actions/workflows/release.yml
+[tag-shield]: https://img.shields.io/github/tag/c3-oss/tpsp.svg?logo=git&logoColor=FFF&style=flat-square
+[tag-url]: https://github.com/c3-oss/tpsp/releases
 
 [metro]: http://www.metro.sp.gov.br
 [cptm]: https://www.cptm.sp.gov.br
@@ -115,26 +115,26 @@ Prata              Operação Normal
 A imagem oficial do projeto é publicada no GitHub Container Registry:
 
 ```sh
-docker pull ghcr.io/caian-org/tpsp:latest
+docker pull ghcr.io/c3-oss/tpsp:latest
 ```
 
 Também é possível usar uma versão específica:
 
 ```sh
-docker pull ghcr.io/caian-org/tpsp:v2.0.4
+docker pull ghcr.io/c3-oss/tpsp:v2.0.4
 ```
 
 Exemplos:
 
 ```sh
 # Exibe o estado de todas as linhas
-docker run --rm ghcr.io/caian-org/tpsp:latest
+docker run --rm ghcr.io/c3-oss/tpsp:latest
 
 # Exibe apenas as linhas do Metro
-docker run --rm ghcr.io/caian-org/tpsp:latest metro
+docker run --rm ghcr.io/c3-oss/tpsp:latest metro
 
 # Exibe as linhas da CPTM em formato JSON
-docker run --rm ghcr.io/caian-org/tpsp:latest cptm --json
+docker run --rm ghcr.io/c3-oss/tpsp:latest cptm --json
 ```
 
 

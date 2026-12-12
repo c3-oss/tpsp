@@ -12,7 +12,7 @@ import (
 const (
 	programName        = "tpsp"
 	programDescription = "CLI for Sao Paulo public transportation line status"
-	programURL         = "https://github.com/caian-org/tpsp"
+	programURL         = "https://github.com/c3-oss/tpsp"
 	apiURL             = "https://www.tictrens.com.br/helper/line-statuses"
 )
 
