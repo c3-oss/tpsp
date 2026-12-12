@@ -1,4 +1,4 @@
-module github.com/caian-org/tpsp
+module github.com/c3-oss/tpsp
 
 go 1.26
 
