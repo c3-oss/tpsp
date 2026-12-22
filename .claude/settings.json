@@ -1,7 +1,7 @@
 {
   "$schema": "https://json.schemastore.org/claude-code-settings.json",
   "_notes": {
-    "purpose": "Claude Code project settings for tpsp. Shared guidance lives in AGENTS.md; skills live in .codex/skills and specialist subagents live in .claude/agents.",
+    "purpose": "Claude Code project settings for tpsp. AGENTS.md holds repository rules. Shared roles and skills live in .agents/agents and .agents/skills.",
     "todo": [
       "Consider a PreToolUse guard before manual edits to generated bin/ output if this repository grows more automation."
     ]
