@@ -10,7 +10,7 @@ file only covers Claude Code orientation.
 
 1. `AGENTS.md` - canonical repository rules.
 2. `README.md` and `docs/README.md` - user-facing CLI behavior.
-3. Relevant `.codex/skills/*/SKILL.md` files for the subsystem being changed.
+3. Relevant `.agents/skills/*/SKILL.md` files for the subsystem being changed.
 
 If this file conflicts with `AGENTS.md`, follow `AGENTS.md` and reconcile this
 file in the same change set.
@@ -18,9 +18,8 @@ file in the same change set.
 ## Claude Code specifics
 
 - Use Claude Code's native subagent feature when the session policy allows it.
-  Specialists live under `.claude/agents/` and mirror `.codex/agents/`.
-- Skills are not duplicated under `.claude/skills/`; the canonical home is
-  `.codex/skills/`.
+  Definitions in `.claude/agents/` load shared roles from `.agents/agents/`.
+- `.claude/skills` links to `.agents/skills/`.
 - Claude Code settings live in `.claude/settings.json`. Hooks are currently
   empty; keep future hooks fail-open unless the repository explicitly requires
   hard blocking behavior.
@@ -43,6 +42,6 @@ file in the same change set.
 
 High-traffic skills:
 
-- `.codex/skills/tpsp-dev-workflow/SKILL.md`
-- `.codex/skills/tpsp-cli-http/SKILL.md`
-- `.codex/skills/repo-commit-and-push/SKILL.md`
+- `.agents/skills/tpsp-dev-workflow/SKILL.md`
+- `.agents/skills/tpsp-cli-http/SKILL.md`
+- `.agents/skills/repo-commit-and-push/SKILL.md`

@@ -85,6 +85,14 @@ Do not edit generated output by hand: `bin/tpsp`, future coverage files, and
 temporary build artifacts are generated. Do not commit credentials, real API
 secrets, or machine-local files.
 
-Skills live under `.codex/skills/`. Codex agents live under `.codex/agents/`;
-Claude Code agents live under `.claude/agents/`. Keep `AGENTS.md` authoritative
-for shared repository rules.
+Keep `AGENTS.md` authoritative for shared repository rules. Edit specialist
+instructions in `.agents/agents/`. The native definitions in `.codex/agents/`
+and `.claude/agents/` load the matching shared file. Keep their names and
+descriptions aligned.
+
+- `tpsp-cli-maintainer` handles CLI behavior, HTTP parsing and output tests.
+- `tpsp-release-packaging-specialist` handles build and release configuration.
+- `tpsp-test-reviewer` checks regressions and coverage, read-only by default.
+
+Codex discovers `.agents/skills/` directly. Claude Code uses the
+`.claude/skills` symlink to the same directory.
