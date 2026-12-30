@@ -66,6 +66,13 @@ Docker image uses a multi-stage build and a `scratch` runtime with CA
 certificates, so preserve static binary behavior (`CGO_ENABLED=0`) unless the
 packaging is updated with matching evidence.
 
+## Issues, pull requests and the board
+
+Use the [`project-board`](.agents/skills/project-board/SKILL.md) skill when work
+is asked for, found, started, blocked, handed over or finished. It has the
+format of issues and pull requests, the labels and the cards on the board named
+in `.github/board`. Merge only when the owner says so explicitly.
+
 ## Commit & Pull Request Guidelines
 
 Recent history uses short imperative messages, with conventional prefixes for
